@@ -69,6 +69,9 @@ Reassemble the tuner unit: don't forget to reconnect the Control Cable, the Lid 
 
 Close the equipment and that's it. 
 
+## More possible culprits
+Ivo [LZ7ST](https://www.qrz.com/db/LZ7ST) also found that his transceiver covers were coated with a fine layer of black paint (the finishing of the radio) near the grounding points, that also contributed to the issue. [Check his post in FT-991A Groups.io mailing list](https://groups.io/g/FT-991A/message/4689).
+
 # Why did this cause the failure?
 
 - But what about the screw? It has a copper ground pad in the board upper side that makes contact with the screw and it is attached to the chassis - that should be enough to conduct the energy right?
