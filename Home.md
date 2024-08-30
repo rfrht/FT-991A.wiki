@@ -34,4 +34,10 @@ Here's a compilation of a few materials that I have produced - hope it is of hel
 | [**Configuring Odd-Split Memories (the DUP functionality)**](https://www.youtube.com/watch?v=l78WAuz7Hgc) | [**FT-991A Panadapter insertion loss test**](https://www.youtube.com/watch?v=yeTeMTJRBIg) |
 | [**Demonstrating FT-991A DSP, Filters and DNR**](https://www.youtube.com/watch?v=lmW0YaEmxj0) | [**CAT and Audio control with VoiceMeeter Banana**](https://www.youtube.com/watch?v=UWEsG-L3iVU) |
 
+# Yaesu FT-710 Amateur Radio Transceiver Articles
+## Getting to know it
+| **[Fixing minor FT-710 out-of-the-box nuisances](https://github.com/rfrht/PY2RAF/blob/master/Improving-FT-710-usability.md)** | to be done |
+| :---: | :---: |
+
+
 73 de PY2RAF.
