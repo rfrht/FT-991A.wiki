@@ -36,7 +36,7 @@ Here's a compilation of a few materials that I have produced - hope it is of hel
 
 # Yaesu FT-710 Amateur Radio Transceiver Articles
 ## Getting to know it
-| **[Fixing minor FT-710 out-of-the-box nuisances](https://github.com/rfrht/PY2RAF/blob/master/Improving-FT-710-usability.md)** | to be done |
+| **[Review: FT-710 under the perspective of a FT-991A user](https://github.com/rfrht/PY2RAF/blob/master/review-ft-710.md)** | **[Fixing minor FT-710 out-of-the-box nuisances](https://github.com/rfrht/PY2RAF/blob/master/Improving-FT-710-usability.md)** |
 | :---: | :---: |
 
 
