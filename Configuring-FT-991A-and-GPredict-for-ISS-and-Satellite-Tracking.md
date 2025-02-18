@@ -155,6 +155,146 @@ start C:\Ham\GPredict\gpredict.exe
 start C:\Ham\GPredict\hamlib\bin\rigctld.exe -v -r \\.\com4 -m 1035 -s 38400 -t 4532 -C "serial_speed=38400,stop_bits=2,rts_state=ON,dtr_state=OFF,serial_handshake=None"
 ~~~
 
+## Bonus: [PE1BZF](https://www.qrz.com/db/pe1bzf) magic batch file
+
+William PE1BZF was kind enough to improve things up and provide a menu-based system to configure different satellites. Ensure to change the `COMPORT` to your respective COM port. Check that out:
+
+~~~
+@echo off
+setlocal
+
+REM ### CONFIG COM-PORT
+set COMPORT=COM8
+
+REM ### BAUDRATE CAT FT-991
+mode %COMPORT% BAUD=38400 PARITY=n DATA=8 > NUL
+
+
+:menu
+cls
+echo Choose one of the following Satellites:
+echo 1. ISS
+echo 2. AO-7
+echo 3. AO-27
+echo 4. AO-73 (FUNCUBE-1)
+echo 5. AO-91 (FOX-1B)
+echo 6. AO-95 (FOX-1C)
+echo 7. Stop en restore settings
+set /p choice=Choose:
+
+if "%choice%"=="1" goto ISS
+if "%choice%"=="2" goto AO-7
+if "%choice%"=="3" goto AO-27
+if "%choice%"=="4" goto AO-73
+if "%choice%"=="5" goto AO-91
+if "%choice%"=="6" goto AO-95
+if "%choice%"=="7" goto stop
+goto invalid
+
+:ISS
+REM config for ISS
+REM EX=display color SQ=squelch off FA=VFO-A MD=modulation CT=ctss CN=tone PC=power output
+set CAT=EX0062;SQ0000;FA145990000;MD0B;CT02;CN00000;PC040;AB;FA437800000;MD0B;CT00;PC015;
+goto gpredict
+
+:AO-7
+REM config for AO-7
+set CAT=EX0063;SQ0000;FA145950000;MD02;CT02;CN00000;PC040;AB;FA435130000;MD02;CT00;PC015;
+goto gpredict
+
+:AO-27
+REM config for AO-27
+set CAT=EX0064;SQ0000;FA145990000;MD0B;CT02;CN00000;PC040;AB;FA437800000;MD0B;CT00;PC015;
+goto gpredict
+
+:AO-73
+REM config for AO-73
+set CAT=EX0065;SQ0000;FA145950000;MD02;CT02;CN00000;PC040;AB;FA435130000;MD02;CT00;PC015;
+goto gpredict
+
+:AO-91
+REM config for AO-91
+set CAT=EX0066;SQ0000;FA145960000;MD0B;CT02;CN00000;PC040;AB;FA435250000;MD0B;CT00;PC015;
+goto gpredict
+
+:AO-95
+REM config for AO-95
+set CAT=EX0060;SQ0000;FA145920000;MD0B;CT02;CN00000;PC040;AB;FA435300000;MD0B;CT00;PC015;
+goto gpredict
+
+:gpredict
+
+REM prevent multiple rigctld and gpredict instancies
+
+set RIG_EXE=rigctld.exe
+ tasklist /fi "imagename eq %RIG_EXE%" | find /i "%RIG_EXE%" > nul
+ if not errorlevel 1 (
+    echo %RIG_EXE% still running.
+    taskkill /f /im %RIG_EXE%
+    goto next
+ ) else (
+    goto next
+ )
+
+:next
+
+ set PREDICT_EXE=gpredict.exe
+ tasklist /fi "imagename eq %PREDICT_EXE%" | find /i "%PREDICT_EXE%" > nul
+ if not errorlevel 1 (
+    echo %PREDICT_EXE% still running.
+    taskkill /f /im %PREDICT_EXE%
+ ) else (
+    goto fireup
+ )
+
+:fireup
+echo| set /p="%CAT%"> %COMPORT%
+start C:\Ham\gpredict\gpredict.exe
+start C:\Ham\gpredict\hamlib\bin\rigctld.exe -v -r %COMPORT% -m 1035 -s 38400 -t 4532 -C "serial_speed=38400,stop_bits=2,rts_state=ON,dtr_state=OFF,serial_handshake=None"
+goto menu
+
+:invalid
+echo Wrong. Try 1 - 7.
+goto menu
+
+:stop
+
+REM Cleanup before exit
+ 
+ set RIG_EXE=rigctld.exe
+ tasklist /fi "imagename eq %RIG_EXE%" | find /i "%RIG_EXE%" > nul
+ if not errorlevel 1 (
+    echo %RIG_EXE% still running.
+    taskkill /f /im %RIG_EXE%
+    goto nextone
+ ) else (
+    goto menu
+ )
+
+:nextone
+
+ set PREDICT_EXE=gpredict.exe
+ tasklist /fi "imagename eq %PREDICT_EXE%" | find /i "%PREDICT_EXE%" > nul
+ if not errorlevel 1 (
+    echo %PREDICT_EXE% still running.
+    taskkill /f /im %PREDICT_EXE%
+ ) else (
+    goto wrapup
+ )
+
+
+:wrapup
+
+REM Restore settings
+set CAT=EX0060;SQ0005;FA145300000;MD0B;CT00;PC015;AB;
+echo| set /p="%CAT%"> %COMPORT%
+start C:\Ham\gpredict\hamlib\bin\rigctld.exe -v -r %COMPORT% -m 1035 -s 38400 -t 4532 -C "serial_speed=38400,stop_bits=2,rts_state=ON,dtr_state=OFF,serial_handshake=None"
+taskkill /f /im %RIG_EXE%
+
+
+endlocal
+~~~
+
 Enjoy!
 
 73 de PY2RAF.
