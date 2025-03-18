@@ -141,7 +141,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 | New In Box Warranty (years)      | 3  | 3  | 3 | 1  | 1 | EOL |
 
 ## CLOSING REMARKS
-Don't expect an rich, full, round, heavy, <insert snakeoil adjective here> sound from its built-in speaker - this is a **compact radio** - don’t forget about it. If you are **not** operating on-the-go or outdoors (the intended application of the speaker), do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - THEN expect it to sound even better than your $TUBE or $LARGE plenty-of-real-estate-for-speaker transceiver. It definitely can sound great - but give it a good external speaker. On the other hand, if you are going outdoors, the radio outputs just the right audio level for signal discrimination when outdoors.
+Don't expect an rich, full, round, heavy, (insert snakeoil/audiophool adjective here> sound from its built-in speaker - this is a **compact radio** - don’t forget about it. If you are **not** operating on-the-go or outdoors (the intended application of the speaker), do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - THEN expect it to sound even better than your $TUBE or $LARGE plenty-of-real-estate-for-speaker transceiver. It definitely can sound great - but give it a good external speaker. On the other hand, if you are going outdoors, the radio outputs just the right audio level for signal discrimination when outdoors.
 
 Again, this is a **compact** equipment - The FT-991A will provide you great TX/RX performance, antenna coupler, VHF/UHF, great DSP performance (same as the grown-ups FTDX10 and FTDX101) in a **small portable package**, and notice again the *small package*. There's a compromise on it if you haven't noticed - When comparing with the IC-7300, the 991A height is **roughly half the height**. Just no enough real estate for a big display. If the larger display is a must, there are other Yaesu and Icom options.
 
@@ -157,7 +157,7 @@ If you are a button and knobs person, **steer clear from this equipment** - Othe
 
 Finally - Radio has been moved, transported, abused, opened, hacked, transmitted for long periods - in [Full power](https://github.com/rfrht/FT-991A/wiki/Ft-991A-Duty-Cycle) settings, made great contacts, good friends, memorable QSOs, tried FT8, RTTY, SSB, FM, C4FM, SSTV, FreeDV, from 160m to 70 cm - and still performs without a glitch, like new.
 
-Very satisfied with the equipment after busy six years ~~harrassing it~~ of operation. I'm ranking it 5/5 - couldn't be different.
+Very satisfied with the equipment after busy six years ~~harrassing it~~ of operation. I'm ranking it 5/5 - couldn't be different. To the point that I [bought a FT-710](https://github.com/rfrht/PY2RAF/blob/master/review-ft-710.md) and moved back to it (grins).
 
 73 de PY2RAF.
 
