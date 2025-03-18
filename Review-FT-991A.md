@@ -2,17 +2,16 @@
 
 This a living and updated version of my original FT-991A review that [I wrote in eHam](https://www.eham.net/reviews/view-product?id=12025) stating my impressions of the equipment.
 
-Last update: Nov 28, 2021
-
+Last update: Mar 18, 2025
 ## CONTEXT
 
 I was QRT from 2004-2018.
 
 After this 14 years hiatus, with more time in my hands and greased relationship with HOA, I decided it was time to make a comeback.
 
-So, in Oct 2018 I made a comeback to the radio with full power, brought the FT-840 to the rural QTH and enjoyed (a lot) the HF comeback. However, the FT-840 is… Tiring: while the sturdy and constant FT-840 delivered well what it promised, the operation is definitely not comfortable: CAT and external interfacing with an PC is a hassle, no DSP, no filters; it is tiring a day-long operation with the 840.
+So, in Oct 2018 I made a proper comeback: brought my 16-year boxed [FT-840](https://www.rigpix.com/yaesu/ft840.htm) to the rural QTH and enjoyed (a lot) the HF comeback. However, the FT-840 is... Tiring: while the sturdy and constant FT-840 delivered well what it promised (note: it doesn't promise a lot), the operation is definitely not comfortable: CAT and external interfacing with an PC is a hassle, no DSP, no filters: it is tiring a day-long operation with the 840.
 
-This time, I wanted a good and comfortable station, without consuming much space and working on all bands: HF/VHF/UHF.
+This time, I wanted a good and comfortable station, without consuming much space (I'm an apartment dweller) and capable of all bands: HF/VHF/UHF.
 
 My first contenders were the FT-857D and IC-7100.
 
@@ -57,9 +56,9 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 
 * I use the notch filter a lot, when working in FT-8 and remove that neighboring QRO station - Works GREAT. Just wish they could have provided a second notch too.
 
-* No provisions for FM broadcast - This in my opinion is a great design choice, because the bandpass filters just shapes out the FM BC range, resulting in a quieter operation in VHF band.
+* No provisions for FM broadcast - This in my opinion is a great design choice, because the bandpass filters just shapes out the FM BC range, resulting in a quieter operation in VHF band. (Note: not entirely true, the VHF front-end might be swamped by really strong signals, read more [here](https://www.reddit.com/r/amateurradio/comments/1gxahma/noticeable_improvement_in_ft991a_2m_rx_when_using/))
 
-* The Scope - While first I sort of frowned at the spectrum analyzer, this is actually useful: Works good and have a selectable bandwidth, from 50 kHz to maximum 1 MHz wide, 500 kHz to each side from the center frequency. Good to find action when you are not in the mood to turn on the computer and panadapter.
+* The Scope - While first I sort of frowned at the spectrum analyzer, this is actually useful: Works good and have a selectable bandwidth, from 50 kHz to maximum 1 MHz wide, 500 kHz to each side from the center frequency. Good to find action when you are not in the mood to turn on the computer and panadapter. **6-year later thoughts** - Well, this isn't the technicolor band scope on recent radios. But I still find it useful.
 
 * The overall radio project - I have reviewed the schematics when working my Panadapter project and so far I have not found any component that is out of production - This is a recent and well thought PCB & component selection project.
 
@@ -142,7 +141,7 @@ And finally, chosen the FT-991A: the equipment was bought new, in November/2018.
 | New In Box Warranty (years)      | 3  | 3  | 3 | 1  | 1 | EOL |
 
 ## CLOSING REMARKS
-Don't expect an rich, full, round, heavy, <insert snakeoil adjective here> sound from its built-in speaker - this is a **compact radio** - don’t forget about it. If you are not operating on-the-go or outdoors, do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - THEN expect it to sound even better than your $TUBE or $LARGE plenty-of-real-estate-for-speaker transceiver. It definitely can sound great - but give it a good external speaker. On the other hand, if you are going outdoors, the radio outputs just the right audio level for signal discrimination when outdoors.
+Don't expect an rich, full, round, heavy, <insert snakeoil adjective here> sound from its built-in speaker - this is a **compact radio** - don’t forget about it. If you are **not** operating on-the-go or outdoors (the intended application of the speaker), do yourself a favor and attach an external speaker (I love Yamaha NS-AP2600, a few bucks in eBay) to your equipment - THEN expect it to sound even better than your $TUBE or $LARGE plenty-of-real-estate-for-speaker transceiver. It definitely can sound great - but give it a good external speaker. On the other hand, if you are going outdoors, the radio outputs just the right audio level for signal discrimination when outdoors.
 
 Again, this is a **compact** equipment - The FT-991A will provide you great TX/RX performance, antenna coupler, VHF/UHF, great DSP performance (same as the grown-ups FTDX10 and FTDX101) in a **small portable package**, and notice again the *small package*. There's a compromise on it if you haven't noticed - When comparing with the IC-7300, the 991A height is **roughly half the height**. Just no enough real estate for a big display. If the larger display is a must, there are other Yaesu and Icom options.
 
@@ -158,7 +157,7 @@ If you are a button and knobs person, **steer clear from this equipment** - Othe
 
 Finally - Radio has been moved, transported, abused, opened, hacked, transmitted for long periods - in [Full power](https://github.com/rfrht/FT-991A/wiki/Ft-991A-Duty-Cycle) settings, made great contacts, good friends, memorable QSOs, tried FT8, RTTY, SSB, FM, C4FM, SSTV, FreeDV, from 160m to 70 cm - and still performs without a glitch, like new.
 
-Very satisfied with the equipment after busy two years ~~harrassing it~~ of operation. I'm ranking it 5/5 - couldn't be different.
+Very satisfied with the equipment after busy six years ~~harrassing it~~ of operation. I'm ranking it 5/5 - couldn't be different.
 
 73 de PY2RAF.
 
