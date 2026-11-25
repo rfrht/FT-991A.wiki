@@ -96,7 +96,7 @@ Let's start with the antenna side - let's talk RX.
 
 Signal comes from **HF/PA Unit** and enters the **Main Unit** (*dark green line*). The first component that the signal will see is a different kind of Surge Arrester - a [1608 SGX Solid-state 35V ESD Supressor Device](https://github.com/user-attachments/files/35374224/1608-SGX.pdf) `(D1002)`. Differently from the hundreds of volts GDTs that you saw next to the antenna, this one is solid state because of the low clamping voltage (35V). Again, this component is also not entirely happy to enter operation, withstanding typically around 500 discharges during its service life span.
 
-A side note - take into account that static charge builds up **quickly** during approaching thunderstorms - check this [static charging from a approaching thunderstorm video](https://youtu.be/wuIWAxCrJCk?t=5) - it gets over hundred of volts in matter of seconds. How fast to reach mere 35V and causing `(D1002)` to bleed the static (and decrease your arrester life time)? So, **disconnect your antenna** during adverse static scenarios.
+A side note - take into account that static charge builds up **quickly** during approaching thunderstorms - check this [static charging from a approaching thunderstorm video](https://youtu.be/wuIWAxCrJCk?t=5) - it gets over hundred of volts in matter of seconds. `R1003` and `L1001` work in tandem to bleed static. But, still, **disconnect your antenna** during adverse static scenarios.
 
 Then- the signal gets in a tee. Two important things happens at this tee:
 
