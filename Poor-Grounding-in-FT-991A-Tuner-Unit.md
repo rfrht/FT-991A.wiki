@@ -108,4 +108,4 @@ Hope that helps; 73 de PY2RAF.
 
 ![](https://rf3.org:8443/q/wink-ground.png)
 
-## [Back to Home](/rfrht/FT-991A/wiki/)
+## [Back to Home](https://github.com/rfrht/FT-991A)
